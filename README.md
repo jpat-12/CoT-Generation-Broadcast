@@ -11,7 +11,7 @@ It has not been tested on any Windows.
 
 ## Getting Started ## 
 
-**[Survey123 to CoT Google Sheet](https://docs.google.com/spreadsheets/d/REDACTED_GOOGLE_ID) <br />
+**[Survey123 to CoT Google Sheet](https://docs.google.com/spreadsheets/d/REDACTED_GOOGLE_ID)** <br />
 [MAKE](https://us1.make.com/)<br />
 ![CoTBreakdown](img/CoTBreakdown.png?raw=true "CoTBreakdown")
 
