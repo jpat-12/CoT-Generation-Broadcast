@@ -9,7 +9,6 @@ It has not been tested on any Windows.
 ## Getting Started ## 
 
 **[Survey123 to CoT Google Sheet](https://docs.google.com/spreadsheets/d/REDACTED_GOOGLE_ID)** <br /><br />
-
 **[MAKE](https://us1.make.com/)**<br />
 
 
