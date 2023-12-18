@@ -5,7 +5,7 @@ This script automates the installation of necessary dependencies and formats eve
 
 
 ## LINKS ## 
-
+**[Youtube Install Walkthrough](https://docs.google.com/spreadsheets/d/REDACTED_GOOGLE_ID)** <br /><br />
 **[Survey123 to CoT Google Sheet](https://docs.google.com/spreadsheets/d/REDACTED_GOOGLE_ID)** <br /><br />
 **[MAKE](https://us1.make.com/)**<br />
 
