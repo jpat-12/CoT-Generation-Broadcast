@@ -129,6 +129,16 @@ elif [[ $choice == "n" ]]; then
 fi
 clear
 
+# The CoT feed holds mission data: only this machine (Node-RED) may fetch it
+if [ -d "/etc/httpd/conf.d" ]; then
+  echo '<FilesMatch "^COT-BROADCAST\.(xml|txt)$">
+    Require local
+</FilesMatch>' | sudo tee /etc/httpd/conf.d/cot-broadcast.conf > /dev/null
+  sudo systemctl reload httpd
+else
+  echo "Apache config folder not found: limit COT-BROADCAST.xml/.txt to localhost yourself"
+fi
+
 # Prompt for file ID
 read -p "Please enter your Google Sheets File ID: " fileid
 
@@ -253,6 +263,9 @@ openssl pkcs12 -nocerts -nodes -in Survey123.p12 -out Survey123.key.pem
 # Move cert.pem & key.pem to opt 
 cd /opt/tak/certs/files
 cp Survey123.key.pem /opt/Survey123.key.pem
+# Private key: readable only by the user who runs Node-RED
+chown "${SUDO_USER:-root}" /opt/Survey123.key.pem
+chmod 600 /opt/Survey123.key.pem
 cp Survey123.cert.pem /opt/Survey123.cert.pem
 clear
 echo ""
