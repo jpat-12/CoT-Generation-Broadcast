@@ -2,9 +2,8 @@
 > [!WARNING]
 > **This repo is deprecated. Don't use it for new installs.** It gets no new features or fixes.
 >
-> Use one of these instead:
-> - **[TeamAwearnessKit-Esri-Integration](https://github.com/jpat-12/TeamAwearnessKit-Esri-Integration)**: sends Survey123 and ArcGIS features to TAK Server.
-> - **[infra-TAK](https://github.com/takwerx/infra-TAK)**: if you already run it, its ETL Runner includes an ArcGIS feed. Survey123 stores its answers in ArcGIS.
+> - **New setup:** use [infra-TAK](https://github.com/takwerx/infra-TAK). Its ETL Runner includes an ArcGIS feed, and Survey123 stores its answers in ArcGIS.
+> - **Existing Survey123 to TAK Server setup:** see [TeamAwearnessKit-Esri-Integration](https://github.com/jpat-12/TeamAwearnessKit-Esri-Integration), which still gets fixes.
 
 # CoT-Generation from Survey123 Data #
 
