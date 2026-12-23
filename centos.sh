@@ -21,7 +21,7 @@ python3 --version
 # Install required packages
 echo "Installing Dependencies & needed Packages"
 sudo yum update
-sudo yum install unzip curl -y
+sudo yum install curl -y
 sudo yum install python3-pip 
 sudo yum install python3-pandas
 sudo yum firewalld
@@ -33,9 +33,8 @@ echo "Setting Up Cot-Gen Directory in Opt"
 sleep 4
 cd /tmp/CoT-Generation-Broadcast/cot-gen
 ls -la
-cp cot-gen.zip /opt
-cd /opt/
-unzip cot-gen.zip 
+mkdir -p /opt/cot-gen/csv
+cp cot-gen/* /opt/cot-gen/
 cd /opt/cot-gen/
 chmod +x /opt/cot-gen/*
 clear
